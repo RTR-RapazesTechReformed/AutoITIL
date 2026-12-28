@@ -180,9 +180,9 @@ F1_852 = {  # (média, desvio)
     "n1": {"SVM": (0.9112, 0.0274), "BERTimbau": (0.9594, 0.0188)},
     "n2": {"SVM": (0.7431, 0.0286), "SetFit": (0.7532, 0.0361), "BERTimbau": (0.8048, 0.0358)},
 }
-CONGELADO = {"n1": (0.9426, 0.0186), "n2": (0.7169, 0.0199)}  # BERTimbau pré-treinado, sem fine-tuning
+CONGELADO = {"n1": (0.9411, 0.0163), "n2": (0.7394, 0.0274)}  # BERTimbau pré-treinado, sem fine-tuning
 ESCALA = {  # F1 macro com 185 e com 852 chamados
-    "n1": {"SVM": (0.842, 0.9112), "BERTimbau": (0.759, 0.9594)},
+    "n1": {"SVM": (0.868, 0.9112), "BERTimbau": (0.759, 0.9594)},
     "n2": {"SVM": (0.651, 0.7431), "SetFit": (0.616, 0.7532), "BERTimbau": (0.522, 0.8048)},
 }
 LIM = {"n1": (0.85, 1.0), "n2": (0.66, 0.90)}
