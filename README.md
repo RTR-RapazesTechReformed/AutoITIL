@@ -45,7 +45,7 @@ frontend/              Interface React + Vite + TypeScript
 db/schema.sql          Esquema do PostgreSQL
 pesquisa_dos_modelos/  Dataset, notebooks de treino, resultados e benchmark
 sample/                Planilhas de exemplo para a demonstração
-docs/                  Contrato da API e calibração do limiar de confiança
+docs/                  Arquitetura, contrato da API e calibração do limiar de confiança
 docker-compose.yml     Postgres, MinIO e (opcional) backend e frontend
 infra/                 Terraform e scripts de deploy na AWS (EC2, RDS e S3)
 ```
